@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#58A6FF"
+        android:pathData="M24,24m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    
+    <!-- Inner circle -->
+    <path
+        android:fillColor="#0D1117"
+        android:pathData="M24,24m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    
+    <!-- Letter J -->
+    <path
+        android:fillColor="#58A6FF"
+        android:pathData="M20,16 L28,16 L28,20 L24,20 L24,28 C24,30 22,32 20,32 C18,32 16,30 16,28 L20,28 C20,28 20,28 20,28 L20,16 Z" />
+</vector> 

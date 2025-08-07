@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background -->
+    <item android:drawable="@color/splash_background" />
+    
+    <!-- Center logo -->
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="@color/splash_accent" />
+            <size android:width="120dp" android:height="120dp" />
+        </shape>
+    </item>
+    
+    <!-- Inner circle -->
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="@color/splash_background" />
+            <size android:width="80dp" android:height="80dp" />
+        </shape>
+    </item>
+    
+    <!-- Text placeholder - would be replaced with actual text in code -->
+</layer-list> 
